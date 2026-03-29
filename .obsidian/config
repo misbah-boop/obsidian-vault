@@ -1,0 +1,45 @@
+{
+  "theme": "obsidian",
+  "accentColor": "",
+  "spellcheck": false,
+  "spellcheckDictionary": [],
+  "spellcheckOnSpace": false,
+  "spellcheckIgnoreCase": false,
+  "readingConfig": {
+    "焦点列表": false
+  },
+  "hasDisabledPlugins": false,
+  "pluginEnabled": {
+    "global-search": true,
+    "switcher": true,
+    "leader": true,
+    "quick-switcher": true,
+    "graph": true,
+    "outgoing-links": true,
+    "tag-pane": true,
+    "page-preview": true,
+    "note-composer": true,
+    "command-palette": true,
+    "status-bar": true,
+    "properties": true,
+    "file-recovery": true,
+    "starred": true,
+    "outline": true,
+    "word-count": true,
+    "file-explorer": true,
+    "search": true,
+    "slash-commands": true,
+    "video": true,
+    "audio": true,
+    "sync": true,
+    "obsidian-git": true
+  },
+  "communityPluginEnabled": {
+    "obsidian-git": true
+  },
+  "社区插件市场": false,
+  "pluginLists": {
+    "enabled": [],
+    "installed": []
+  }
+}
